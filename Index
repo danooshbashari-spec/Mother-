@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>روز مادر مبارک ناهید ❤️</title>
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+background:linear-gradient(135deg,#ffc4d8,#fff0f5,#f7b7d0);
+font-family:Tahoma,sans-serif;
+text-align:center;
+color:#a52c60;
+padding:20px;
+}
+.card{
+max-width:430px;
+width:100%;
+background:#fffafc;
+border:5px double #d6a64c;
+border-radius:25px;
+padding:30px 20px;
+box-shadow:0 10px 35px #9d356455;
+}
+h1{color:#c52e70}
+p{line-height:2.5}
+.flowers{font-size:35px}
+button{
+background:#d94b82;
+color:white;
+border:0;
+border-radius:30px;
+padding:15px 25px;
+font-size:17px;
+cursor:pointer;
+}
+#gift{display:none;animation:show 1.5s}
+@keyframes show{
+from{opacity:0;transform:translateY(25px)}
+to{opacity:1;transform:translateY(0)}
+}
+.heart{font-size:30px;animation:beat 1s infinite}
+@keyframes beat{50%{transform:scale(1.3)}}
+</style>
+</head>
+<body>
+<div class="card">
+<div class="flowers">🌹🌷🦋🌷🌹</div>
+<h1>مادر عزیزم ناهید</h1>
+<h2>روزت مبارک ❤️</h2>
+
+<div id="start">
+<p>یک هدیه کوچک برای بهترین مادر دنیا دارم...</p>
+<button onclick="openGift()">باز کردن هدیه 💌</button>
+</div>
+
+<div id="gift">
+<div class="flowers">🌸🌹🌸</div>
+<h1>مامان ناهید عزیزم</h1>
+<p>
+تو قشنگ‌ترین نعمت زندگی منی.<br>
+ممنونم برای تمام مهربانی‌هایت.<br>
+آرزو می‌کنم همیشه شاد و سلامت باشی.
+</p>
+<div class="heart">❤️❤️❤️</div>
+<h2>دوستت دارم مادر</h2>
+<p><b>با تمام عشق، از طرف پسرت ❤️</b></p>
+<div class="flowers">🌹🦋🌹</div>
+</div>
+</div>
+
+<script>
+function openGift(){
+document.getElementById("start").style.display="none";
+document.getElementById("gift").style.display="block";
+}
+</script>
+</body>
+</html>
